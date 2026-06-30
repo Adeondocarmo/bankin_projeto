@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Banking</h1>
+        <h2>Depósitos</h2>
+        <form id="form-deposito">
+            <input id="nome-beneficiario" type="text" required placeholder="Nome completo do beneficiário">
+            <p class="error-message">
+                O nome precisa ser completo
+            </p>
+            <input id="numero-conta" type="number" required placeholder="Numero da conta">
+            <input id="valor-deposito" type="number" required placeholder="Valor">
+            <textarea id="descricao" placeholder="Descrição opicional"></textarea>
+            <button id="btn-depositar" type="submit">Depositar</button>
+        </form>
+        <p class="sucess-message"></p>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
